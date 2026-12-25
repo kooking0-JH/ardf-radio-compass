@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <script>
-/* ?embed=1 : 티스토리 본문 삽입용 – 스크롤 막대·이동 버튼 없이 전체 슬라이드를 세로로 표시 */
-if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add('embed');Element.prototype.scrollIntoView=function(){};window.addEventListener('keydown',e=>e.stopImmediatePropagation(),true);}
+/* ?embed=1 : 티스토리 본문 삽입용 – 전체 슬라이드를 세로로 표시, 이동 키는 바깥 글로 전달 */
+if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add('embed');Element.prototype.scrollIntoView=function(){};window.addEventListener('keydown',e=>{e.stopImmediatePropagation();if(e.ctrlKey||e.altKey||e.metaKey)return;const sp=e.key===' ';if(sp&&e.target.closest&&e.target.closest('button,a,input,select'))return;const d=(sp&&!e.shiftKey)||e.key==='PageDown'||e.key==='ArrowRight'?1:(sp||e.key==='PageUp'||e.key==='ArrowLeft'?-1:0);if(d){e.preventDefault();parent.postMessage({type:'ardf-lecture:move',d:d},'*');}},true);}
 </script>
 <title>ARDF 강연 – 전파·나침반·지도·루트</title>
 <style>
