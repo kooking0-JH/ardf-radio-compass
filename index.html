@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <title>ARDF 강연 – 전파·나침반·지도·루트</title>
+<script>
+/* ?embed=1 : 티스토리 본문 삽입용 – 전체 슬라이드를 세로로 표시, 이동 키는 바깥 글로 전달 */
+if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add('embed');Element.prototype.scrollIntoView=function(){};window.addEventListener('keydown',e=>{e.stopImmediatePropagation();if(e.ctrlKey||e.altKey||e.metaKey)return;const sp=e.key===' ';if(sp&&e.target.closest&&e.target.closest('button,a,input,select'))return;const d=(sp&&!e.shiftKey)||e.key==='PageDown'||e.key==='ArrowRight'?1:(sp||e.key==='PageUp'||e.key==='ArrowLeft'?-1:0);if(d){e.preventDefault();parent.postMessage({type:'ardf-lecture:move',d:d},'*');}},true);}
+</script>
 <style>
 :root{--ink:#1d2733;--sub:#5b6775;--line:#d5dbe2;--body:#0b63c5;--bez:#c25e00;--ndl:#d62828;--ok:#1f8a4c}
 *{box-sizing:border-box}
@@ -55,7 +59,7 @@ table.map th,table.map td{border:1px solid var(--line);padding:4px 6px;text-alig
 table.map th{background:#eef2f6;width:64px}
 table.map tr:nth-child(2) td{background:#fff3c4;font-weight:800}
 .small{margin:6px 0 0;font-size:.88rem;color:var(--sub)}
-@media(max-width:1000px){.kgrid{grid-template-columns:1fr}}
+@media(max-width:1px){.kgrid{grid-template-columns:1fr}}
 
 
 /* 전파 */
@@ -154,13 +158,13 @@ ul.lgh{display:flex;flex-wrap:wrap;gap:4px 16px}
 .rgrid table.ht tr th:first-child{background:#eef2f6;text-align:left}
 .rgrid table.ht tr:nth-child(2) td{background:#fff;font-weight:400}
 .rgrid table.ht tr:nth-child(3) td{background:#fff3c4;font-weight:800}
-@media(max-width:1000px){.rgrid>div{flex-direction:column}}
+@media(max-width:1px){.rgrid>div{flex-direction:column}}
 .pairs{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .g2c{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .g2c .head h2{font-size:1.08rem}
 .g2c .cap{font-size:.95rem}
 .gh{font-size:1.25rem;font-weight:800;border-bottom:3px solid;padding:0 4px 4px;margin-bottom:10px}
-@media(max-width:1000px){.pairs{grid-template-columns:1fr}}
+@media(max-width:1px){.pairs{grid-template-columns:1fr}}
 .nx .card::after{display:none!important}
 .pf{border:2px solid var(--bez)} .pf .num{background:var(--bez)} .pf .cap b{color:var(--bez)}
 .pb{border:2px solid var(--body)} .pb .num{background:var(--body)} .pb .cap b{color:var(--body)}
@@ -194,7 +198,7 @@ table.leg{border-collapse:collapse;font-size:.98rem;line-height:1.5}
 table.leg td{padding:2px 6px 2px 0}
 table.leg i{display:inline-block;width:22px;height:14px;border-radius:3px;vertical-align:middle}
 ol.ol{margin:0;padding-left:20px;line-height:1.7;font-size:.98rem}
-@media(max-width:1000px){.pgrid,.sgrid{grid-template-columns:1fr}.card::after{display:none}}
+@media(max-width:1px){.pgrid,.sgrid{grid-template-columns:1fr}.card::after{display:none}}
 
 /* 쪽 이동 버튼 */
 .nav{position:fixed;right:18px;bottom:18px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:12px;padding:6px 8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
@@ -1125,7 +1129,7 @@ table.map th,table.map td{border:1px solid var(--line);padding:4px 6px;text-alig
 table.map th{background:#eef2f6;width:64px}
 table.map tr:nth-child(2) td{background:#fff3c4;font-weight:800}
 .small{margin:6px 0 0;font-size:.88rem;color:var(--sub)}
-@media(max-width:1000px){.kgrid{grid-template-columns:1fr}}
+@media(max-width:1px){.kgrid{grid-template-columns:1fr}}
 
 
 /* 전파 */
@@ -1224,13 +1228,13 @@ ul.lgh{display:flex;flex-wrap:wrap;gap:4px 16px}
 .rgrid table.ht tr th:first-child{background:#eef2f6;text-align:left}
 .rgrid table.ht tr:nth-child(2) td{background:#fff;font-weight:400}
 .rgrid table.ht tr:nth-child(3) td{background:#fff3c4;font-weight:800}
-@media(max-width:1000px){.rgrid>div{flex-direction:column}}
+@media(max-width:1px){.rgrid>div{flex-direction:column}}
 .pairs{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .g2c{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .g2c .head h2{font-size:1.08rem}
 .g2c .cap{font-size:.95rem}
 .gh{font-size:1.25rem;font-weight:800;border-bottom:3px solid;padding:0 4px 4px;margin-bottom:10px}
-@media(max-width:1000px){.pairs{grid-template-columns:1fr}}
+@media(max-width:1px){.pairs{grid-template-columns:1fr}}
 .nx .card::after{display:none!important}
 .pf{border:2px solid var(--bez)} .pf .num{background:var(--bez)} .pf .cap b{color:var(--bez)}
 .pb{border:2px solid var(--body)} .pb .num{background:var(--body)} .pb .cap b{color:var(--body)}
@@ -1264,7 +1268,7 @@ table.leg{border-collapse:collapse;font-size:.98rem;line-height:1.5}
 table.leg td{padding:2px 6px 2px 0}
 table.leg i{display:inline-block;width:22px;height:14px;border-radius:3px;vertical-align:middle}
 ol.ol{margin:0;padding-left:20px;line-height:1.7;font-size:.98rem}
-@media(max-width:1000px){.pgrid,.sgrid{grid-template-columns:1fr}.card::after{display:none}}
+@media(max-width:1px){.pgrid,.sgrid{grid-template-columns:1fr}.card::after{display:none}}
 
 /* 쪽 이동 버튼 */
 .nav{position:fixed;right:18px;bottom:18px;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.95);border:1px solid var(--line);border-radius:12px;padding:6px 8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
@@ -2242,6 +2246,11 @@ td.qz{min-width:42px;background:#fffdf3}td.qz.ex{font-weight:800}td.qz.show{font
 #sl-rotcmp .rccard:nth-child(1) .rcsteps{grid-template-columns:1.3fr 1.05fr 1.2fr}
 </style>
 
+<style>
+html.embed,html.embed body{overflow:hidden!important;background:transparent}
+html.embed .slide{height:57.25vw!important}
+html.embed body .nav{display:none!important}
+</style>
 </head>
 <body>
 
